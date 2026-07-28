@@ -1,0 +1,32 @@
+websocket:
+  url: "ws://127.0.0.1:3001"
+
+qq:
+  group-id: "123456789"
+  admins:
+    - "123456789"
+
+binding:
+  enabled: false
+  reject-message: "§b您尚未绑定QQ，无法进入服务器\n§7请先在QQ群 §e{group} §7完成绑定"
+
+forwarding:
+  game-to-group:
+    enabled: false
+    require-prefix: true
+    prefix: "#qq "
+  group-to-game:
+    enabled: false
+    require-prefix: true
+    prefix: "#mc "
+
+commands:
+  bind: "绑定"
+  bind-confirm: "是"
+  server-status: "查服"
+  server-picture: "cf"
+  balance: "查账"
+  console: "c/"
+  mute-all: "停一下"
+  unmute-all: "好"
+  private-ban: "BAN"

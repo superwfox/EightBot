@@ -1,0 +1,8 @@
+name: EightBot
+version: '${version}'
+
+main: sudark2.Sudark.eightBot.EightBot
+api-version: '1.21'
+load: STARTUP
+
+authors: [ Sudark ]
